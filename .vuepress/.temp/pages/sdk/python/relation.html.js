@@ -1,0 +1,3 @@
+import comp from "E:/FreelyBase/FreelyBase/docs/.vuepress/.temp/pages/sdk/python/relation.html.vue"
+const data = JSON.parse("{\"path\":\"/sdk/python/relation.html\",\"title\":\"数据关联\",\"lang\":\"zh-CN\",\"frontmatter\":{\"title\":\"数据关联\"},\"headers\":[{\"level\":2,\"title\":\"一对一关联（Pointer）\",\"slug\":\"一对一关联-pointer\",\"link\":\"#一对一关联-pointer\",\"children\":[]},{\"level\":2,\"title\":\"多对多关联（Relation）\",\"slug\":\"多对多关联-relation\",\"link\":\"#多对多关联-relation\",\"children\":[]}],\"git\":{\"createdTime\":1776860276000,\"updatedTime\":1776860276000,\"contributors\":[{\"name\":\"大菠萝\",\"email\":\"daboluo719@gmail.com\",\"commits\":1}]},\"filePathRelative\":\"sdk/python/relation.md\"}")
+export { comp, data }

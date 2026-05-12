@@ -1,0 +1,3 @@
+import comp from "E:/FreelyBase/FreelyBase/docs/.vuepress/.temp/pages/sdk/python/file.html.vue"
+const data = JSON.parse("{\"path\":\"/sdk/python/file.html\",\"title\":\"文件管理\",\"lang\":\"zh-CN\",\"frontmatter\":{},\"headers\":[{\"level\":2,\"title\":\"上传文件\",\"slug\":\"上传文件\",\"link\":\"#上传文件\",\"children\":[]},{\"level\":2,\"title\":\"存入数据字段\",\"slug\":\"存入数据字段\",\"link\":\"#存入数据字段\",\"children\":[]},{\"level\":2,\"title\":\"获取完整 URL\",\"slug\":\"获取完整-url\",\"link\":\"#获取完整-url\",\"children\":[]}],\"git\":{\"createdTime\":1776335855000,\"updatedTime\":1776335855000,\"contributors\":[{\"name\":\"大菠萝\",\"email\":\"daboluo719@gmail.com\",\"commits\":1}]},\"filePathRelative\":\"sdk/python/file.md\"}")
+export { comp, data }

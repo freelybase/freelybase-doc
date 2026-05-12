@@ -1,0 +1,13 @@
+{
+  "name": "freelybase-docs",
+  "version": "1.0.0",
+  "scripts": {
+    "dev": "vuepress dev .",
+    "build": "vuepress build ."
+  },
+  "devDependencies": {
+    "@vuepress/bundler-vite": "2.0.0-rc.18",
+    "vuepress": "2.0.0-rc.18",
+    "vuepress-theme-reco": "2.0.0-rc.25"
+  }
+}

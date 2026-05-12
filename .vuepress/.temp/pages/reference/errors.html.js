@@ -1,0 +1,3 @@
+import comp from "E:/FreelyBase/FreelyBase/docs/.vuepress/.temp/pages/reference/errors.html.vue"
+const data = JSON.parse("{\"path\":\"/reference/errors.html\",\"title\":\"错误码\",\"lang\":\"zh-CN\",\"frontmatter\":{},\"headers\":[{\"level\":2,\"title\":\"HTTP 状态码\",\"slug\":\"http-状态码\",\"link\":\"#http-状态码\",\"children\":[]},{\"level\":2,\"title\":\"套餐限制错误\",\"slug\":\"套餐限制错误\",\"link\":\"#套餐限制错误\",\"children\":[]}],\"git\":{\"createdTime\":1776335855000,\"updatedTime\":1776335855000,\"contributors\":[{\"name\":\"大菠萝\",\"email\":\"daboluo719@gmail.com\",\"commits\":1}]},\"filePathRelative\":\"reference/errors.md\"}")
+export { comp, data }

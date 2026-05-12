@@ -1,0 +1,91 @@
+{
+  "hash": "51d3fbf7",
+  "configHash": "61f95884",
+  "lockfileHash": "2851555d",
+  "browserHash": "0d069cd1",
+  "optimized": {
+    "@vue/devtools-api": {
+      "src": "../../../node_modules/@vuepress/client/node_modules/@vue/devtools-api/dist/index.js",
+      "file": "@vue_devtools-api.js",
+      "fileHash": "e77b7b25",
+      "needsInterop": false
+    },
+    "@vuepress/shared": {
+      "src": "../../../node_modules/@vuepress/shared/dist/index.js",
+      "file": "@vuepress_shared.js",
+      "fileHash": "eb0cbdd7",
+      "needsInterop": false
+    },
+    "vue": {
+      "src": "../../../node_modules/vue/dist/vue.runtime.esm-bundler.js",
+      "file": "vue.js",
+      "fileHash": "6f994fb6",
+      "needsInterop": false
+    },
+    "vue-router": {
+      "src": "../../../node_modules/vue-router/dist/vue-router.esm-bundler.js",
+      "file": "vue-router.js",
+      "fileHash": "7df2356d",
+      "needsInterop": false
+    },
+    "@composables/index.js": {
+      "src": "../../../node_modules/vuepress-theme-reco/lib/client/composables/index.js",
+      "file": "@composables_index__js.js",
+      "fileHash": "db6d3cb3",
+      "needsInterop": false
+    },
+    "@utils/resolveStyles.js": {
+      "src": "../../../node_modules/vuepress-theme-reco/lib/client/utils/resolveStyles.js",
+      "file": "@utils_resolveStyles__js.js",
+      "fileHash": "141f40e9",
+      "needsInterop": false
+    },
+    "@utils/index.js": {
+      "src": "../../../node_modules/vuepress-theme-reco/lib/client/utils/index.js",
+      "file": "@utils_index__js.js",
+      "fileHash": "840178ae",
+      "needsInterop": false
+    },
+    "@components/global/index.js": {
+      "src": "../../../node_modules/vuepress-theme-reco/lib/client/components/global/index.js",
+      "file": "@components_global_index__js.js",
+      "fileHash": "f5f5253f",
+      "needsInterop": false
+    },
+    "@utils/other.js": {
+      "src": "../../../node_modules/vuepress-theme-reco/lib/client/utils/other.js",
+      "file": "@utils_other__js.js",
+      "fileHash": "4be7d6c0",
+      "needsInterop": false
+    },
+    "@components/icons/index.js": {
+      "src": "../../../node_modules/vuepress-theme-reco/lib/client/components/icons/index.js",
+      "file": "@components_icons_index__js.js",
+      "fileHash": "72c55dd5",
+      "needsInterop": false
+    },
+    "@utils/other": {
+      "src": "../../../node_modules/vuepress-theme-reco/lib/client/utils/other.js",
+      "file": "@utils_other.js",
+      "fileHash": "25016b5a",
+      "needsInterop": false
+    }
+  },
+  "chunks": {
+    "chunk-UKOHN5HC": {
+      "file": "chunk-UKOHN5HC.js"
+    },
+    "chunk-F7DT3TZR": {
+      "file": "chunk-F7DT3TZR.js"
+    },
+    "chunk-WHAQN3TD": {
+      "file": "chunk-WHAQN3TD.js"
+    },
+    "chunk-O7JDFLSM": {
+      "file": "chunk-O7JDFLSM.js"
+    },
+    "chunk-UVKRO5ER": {
+      "file": "chunk-UVKRO5ER.js"
+    }
+  }
+}

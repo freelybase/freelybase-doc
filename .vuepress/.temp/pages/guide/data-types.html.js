@@ -1,0 +1,3 @@
+import comp from "E:/FreelyBase/FreelyBase/docs/.vuepress/.temp/pages/guide/data-types.html.vue"
+const data = JSON.parse("{\"path\":\"/guide/data-types.html\",\"title\":\"数据类型\",\"lang\":\"zh-CN\",\"frontmatter\":{},\"headers\":[{\"level\":2,\"title\":\"基本类型\",\"slug\":\"基本类型\",\"link\":\"#基本类型\",\"children\":[]},{\"level\":2,\"title\":\"特殊类型\",\"slug\":\"特殊类型\",\"link\":\"#特殊类型\",\"children\":[]},{\"level\":2,\"title\":\"Android SDK 类型映射\",\"slug\":\"android-sdk-类型映射\",\"link\":\"#android-sdk-类型映射\",\"children\":[]}],\"git\":{\"createdTime\":1776335855000,\"updatedTime\":1776335855000,\"contributors\":[{\"name\":\"大菠萝\",\"email\":\"daboluo719@gmail.com\",\"commits\":1}]},\"filePathRelative\":\"guide/data-types.md\"}")
+export { comp, data }
